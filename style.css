@@ -1,0 +1,41 @@
+body {
+    font-family: sans-serif;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #f0f0f0;
+}
+
+.form {
+    margin: 20px 0;
+}
+
+.guessField {
+    padding: 5px;
+    font-size: 16px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+}
+
+.guessSubmit {
+    padding: 8px 12px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+.resultParas p {
+    margin: 5px 0;
+    font-size: 18px;
+}
+
+.lastResult {
+    color: #333;
+}
+
+.lowOrHi {
+    font-weight: bold;
+}
